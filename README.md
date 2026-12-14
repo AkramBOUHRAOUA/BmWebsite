@@ -1,29 +1,14 @@
-# BM Graphic Agency - Landing Page
+# BM Graphic landing page
 
-This repository contains the landing page for **BM Graphic Agency**, built using **Tailwind CSS**. The landing page is designed to showcase the agency's services in graphic design, web development, and branding. It highlights the agency's professional capabilities with a clean, responsive design.
+The first website I made for BM Graphic, a print and communication agency: a single landing page presenting the agency's services (graphic design, illustration, web development), its team and some of its work. It was later replaced by the full online shop in [bmgraphic-site](https://github.com/AkramBOUHRAOUA/bmgraphic-site).
 
-## Features
+It's plain HTML styled with Tailwind CSS, with Font Awesome for the icons. The page is `src/landing.html`.
 
-- **Responsive Navigation Bar**: Smooth and adaptable navigation for all devices.
-- **Hero Section**: Engaging hero section with background images to grab attention.
-- **Service Descriptions**: Detailed sections showcasing the agency's offerings, including:
-  - Graphic Design
-  - Illustration
-  - Web Development
-- **Team Section**: Present the team with clear, professional layouts.
-- **Project Highlights**: Showcase previous work in a visually appealing way.
-- **Modern Design**: Minimalist layout with clean typography and visuals.
-- **Tailwind CSS**: Utilizes the Tailwind CSS framework for fast and responsive styling.
-- **Font Awesome Integration**: Incorporates iconography for enhanced visual communication.
+## Building the CSS
 
-## Technologies Used
+```bash
+npm install
+npm run build      # or npm run watch while editing
+```
 
-- **HTML**
-- **Tailwind CSS**
-- **Font Awesome**
-
-## How to Use
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/bm-graphic-agency.git
+Then open `src/landing.html` in a browser.
